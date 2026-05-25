@@ -68,21 +68,21 @@ export default function AdminDashboard() {
             <div style={{ display: 'flex', gap: '15px', padding: '20px 0', borderBottom: '1px solid #222', alignItems: 'center' }}>
               <div style={{ width: '36px', height: '36px', borderRadius: '8px', backgroundColor: '#1E3A8A', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '16px' }}>🎬</div>
               <div>
-                <div style={{ color: 'white', fontSize: '14px', marginBottom: '4px' }}>Film "JUMBO" berhasil diunggah oleh admin</div>
+                <div style={{ color: 'white', fontSize: '14px', marginBottom: '4px' }}>Film &quot;JUMBO&quot; berhasil diunggah oleh admin</div>
                 <div style={{ color: '#6B7280', fontSize: '12px' }}>🕒 2 MENIT YANG LALU</div>
               </div>
             </div>
             <div style={{ display: 'flex', gap: '15px', padding: '20px 0', borderBottom: '1px solid #222', alignItems: 'center' }}>
               <div style={{ width: '36px', height: '36px', borderRadius: '8px', backgroundColor: '#064E3B', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '16px' }}>🎵</div>
               <div>
-                <div style={{ color: 'white', fontSize: '14px', marginBottom: '4px' }}>Musik "Rahasia Hati" berhasil diunggah oleh admin</div>
+                <div style={{ color: 'white', fontSize: '14px', marginBottom: '4px' }}>Musik &quot;Rahasia Hati&quot; berhasil diunggah oleh admin</div>
                 <div style={{ color: '#6B7280', fontSize: '12px' }}>🕒 1 JAM YANG LALU</div>
               </div>
             </div>
             <div style={{ display: 'flex', gap: '15px', padding: '20px 0', alignItems: 'center' }}>
               <div style={{ width: '36px', height: '36px', borderRadius: '8px', backgroundColor: '#78350F', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '16px' }}>📰</div>
               <div>
-                <div style={{ color: 'white', fontSize: '14px', marginBottom: '4px' }}>Berita "IHSG Diproyeksi Rawan Koreksi, 6 Saham Ini Diprediksi Bisa Cuan" berhasil diunggah oleh admin</div>
+                <div style={{ color: 'white', fontSize: '14px', marginBottom: '4px' }}>Berita &quot;IHSG Diproyeksi Rawan Koreksi, 6 Saham Ini Diprediksi Bisa Cuan&quot; berhasil diunggah oleh admin</div>
                 <div style={{ color: '#6B7280', fontSize: '12px' }}>🕒 3 JAM YANG LALU</div>
               </div>
             </div>
